@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maynard Rafael Pascasio — Governance, Documentation, Project Administration</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #0f172a;
+    --accent: #2563eb;
+    --accent-2: #0ea5e9;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  h1, h2, h3, h4 {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+  .gradient-text {
+    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-2) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+  .card-hover {
+    transition: all 0.3s ease;
+  }
+  .card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  }
+  .nav-link {
+    position: relative;
+  }
+  .nav-link:after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background: var(--accent);
+    transition: width 0.3s ease;
+  }
+  .nav-link:hover:after, .nav-link.active:after {
+    width: 100%;
+  }
+  .hero-quote:before {
+    content: '"';
+    font-size: 4rem;
+    line-height: 0;
+    color: var(--accent);
+    opacity: 0.2;
+    position: absolute;
+    top: 1rem;
+    left: -1rem;
+  }
+  @media (max-width: 390px) {
+    .hero-quote:before {
+      font-size: 3rem;
+      left: -0.5rem;
+    }
+  }
+  .mobile-menu {
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+  }
+  .mobile-menu.open {
+    transform: translateX(0);
+  }
+</style>
+</head>
+<body class="antialiased">
+  <!-- Navigation -->
+  <header class="fixed w-full top-0 z-50 glass">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <div class="flex items-center">
+          <a href="#home" class="text-lg sm:text-xl font-bold text-slate-900">
+            MAYNARD<span class="gradient-text">SOLUTIONS</span>
+          </a>
+        </div>
+        <nav class="hidden lg:flex items-center space-x-8">
+          <a href="#home" class="nav-link text-sm font-medium text-slate-700 hover:text-slate-900">Home</a>
+          <a href="#transformation" class="nav-link text-sm font-medium text-slate-700 hover:text-slate-900">Transformation</a>
+          <a href="#solutions" class="nav-link text-sm font-medium text-slate-700 hover:text-slate-900">Solutions</a>
+          <a href="#current-activities" class="nav-link text-sm font-medium text-slate-700 hover:text-slate-900">Current Activities</a>
+          <a href="#ai-systems" class="nav-link text-sm font-medium text-slate-700 hover:text-slate-900">AI-Assisted Systems</a>
+          <a href="#field-enterprise" class="nav-link text-sm font-medium text-slate-700 hover:text-slate-900">Field Enterprise</a>
+          <a href="#pascalogix" class="nav-link text-sm font-medium text-slate-700 hover:text-slate-900">Pascalogix Structura</a>
+          <a href="#writing" class="nav-link text-sm font-medium text-slate-700 hover:text-slate-900">Writing</a>
+          <a href="#contact" class="nav-link text-sm font-medium text-slate-700 hover:text-slate-900">Contact</a>
+        </nav>
+        <button id="menu-btn" class="lg:hidden p-2 rounded-md text-slate-700 hover:bg-slate-100 focus:outline-none">
+          <i class="fas fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu fixed top-16 right-0 w-64 h-screen bg-white shadow-2xl lg:hidden z-40">
+      <div class="flex flex-col p-6 space-y-6">
+        <a href="#home" class="mobile-nav-link text-slate-700 font-medium">Home</a>
+        <a href="#transformation" class="mobile-nav-link text-slate-700 font-medium">Personal & Professional Transformation</a>
+        <a href="#solutions" class="mobile-nav-link text-slate-700 font-medium">Solutions</a>
+        <a href="#current-activities" class="mobile-nav-link text-slate-700 font-medium">Current Activities</a>
+        <a href="#ai-systems" class="mobile-nav-link text-slate-700 font-medium">AI-Assisted Systems</a>
+        <a href="#field-enterprise" class="mobile-nav-link text-slate-700 font-medium">Applied Livelihood & Field Enterprise</a>
+        <a href="#pascalogix" class="mobile-nav-link text-slate-700 font-medium">Pascalogix Structura</a>
+        <a href="#writing" class="mobile-nav-link text-slate-700 font-medium">Writing / Notes</a>
+        <a href="#contact" class="mobile-nav-link text-slate-700 font-medium">Contact / Intake</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 lg:pt-40 lg:pb-28 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+      <div class="absolute inset-0 bg-gradient-to-br from-blue-50 via-slate-50 to-sky-50 -z-10"></div>
+      <div class="absolute top-0 right-0 w-1/3 h-1/3 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse"></div>
+      <div class="max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <div class="inline-flex items-center px-4 py-1.5 rounded-full bg-blue-100 text-blue-700 text-sm font-medium mb-6">
+              <span class="w-2 h-2 rounded-full bg-blue-600 mr-2"></span>
+              AI-Assisted Systems · Intent Before Intelligence
+            </div>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-slate-900 leading-tight mb-6">
+              Maynard Rafael Pascasio
+            </h1>
+            <p class="text-xl sm:text-2xl text-slate-700 font-medium mb-4">
+              Accountancy-trained governance, documentation, and project administration operator.
+            </p>
+            <p class="text-base text-slate-600 mb-8">
+              Passed the May 1998 CPA Licensure Examination. CPA license status is not represented as active unless separately updated and verified.
+            </p>
+            <div class="flex flex-wrap gap-4">
+              <a href="#solutions" class="px-6 py-3 bg-slate-900 text-white rounded-lg font-medium hover:bg-slate-800 transition-all shadow-lg hover:shadow-xl">
+                View Solutions
+              </a>
+              <a href="#contact" class="px-6 py-3 bg-white text-slate-900 border border-slate-300 rounded-lg font-medium hover:bg-slate-50 transition-all shadow-sm">
+                Start Intake
+              </a>
+            </div>
+          </div>
+          <div class="relative">
+            <div class="bg-white p-8 sm:p-10 rounded-2xl shadow-xl border border-slate-100 relative hero-quote">
+              <p class="text-lg sm:text-xl text-slate-700 leading-relaxed italic">
+                Systems fail before they begin when records, responsibilities, approvals, and workflows are not put in order. Software does not fix the absence of structure. Order must come first.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personal & Professional Transformation -->
+    <section id="transformation" class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-white">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">Personal & Professional Transformation</h2>
+          <div class="w-20 h-1 bg-gradient-to-r from-blue-600 to-sky-500 mx-auto rounded-full"></div>
+        </div>
+        <div class="bg-slate-50 rounded-2xl p-6 sm:p-10 border border-slate-100">
+          <p class="text-lg text-slate-700 leading-relaxed">
+            This site is a public working space. It gathers professional formation, current rebuilding, advisory direction, applied learning, field enterprise activity, writing, and systems work in one place. The purpose is to show how documentation, governance, project administration, and AI-assisted workflows are built into usable systems, not presented as theory or isolated tasks.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solutions -->
+    <section id="solutions" class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">Solutions</h2>
+          <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+            Records, workflows, project documents, and AI-assisted work turned into usable systems.
+          </p>
+          <div class="w-20 h-1 bg-gradient-to-r from-blue-600 to-sky-500 mx-auto rounded-full mt-6"></div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-100 mb-12">
+          <p class="text-lg text-slate-700 mb-6 leading-relaxed">
+            Scattered records do not become systems just because they are placed inside software. The work must first be put in order: records, responsibilities, approvals, workflows, evidence, and outputs. My solutions are built for that layer — where project files, business documents, field realities, and AI-assisted work are turned into systems people can actually use.
+          </p>
+          <div class="grid sm:grid-cols-2 gap-4 mt-8">
+            <div class="flex items-start gap-3">
+              <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+              <p class="text-slate-700">This page is not built around job-hunting. It is built around fit.</p>
+            </div>
+            <div class="flex items-start gap-3">
+              <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+              <p class="text-slate-700">The practical value is turning scattered work into usable systems.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="text-2xl font-bold text-slate-900 mb-8">Solution Areas</h3>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-white rounded-xl p-6 border border-slate-100 card-hover shadow-sm">
+            <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+              <i class="fas fa-folder-tree text-blue-600 text-xl"></i>
+            </div>
+            <h4 class="text-lg font-semibold text-slate-900 mb-2">Documentation-to-System Build</h4>
+            <p class="text-slate-600 text-sm">Converting scattered files, forms, and records into governed documentation systems with clear authority and retention.</p>
+          </div>
+          <div class="bg-white rounded-xl p-6 border border-slate-100 card-hover shadow-sm">
+            <div class="w-12 h-12 bg-sky-100 rounded-lg flex items-center justify-center mb-4">
+              <i class="fas fa-diagram-project text-sky-600 text-xl"></i>
+            </div>
+            <h4 class="text-lg font-semibold text-slate-900 mb-2">Project Administration Systems</h4>
+            <p class="text-slate-600 text-sm">File structures, controls, and evidence trails that support project execution, reporting, and close-out.</p>
+          </div>
+          <div class="bg-white rounded-xl p-6 border border-slate-100 card-hover shadow-sm">
+            <div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">
+              <i class="fas fa-database text-indigo-600 text-xl"></i>
+            </div>
+            <h4 class="text-lg font-semibold text-slate-900 mb-2">Pre-ERP Preparation</h4>
+            <p class="text-slate-600 text-sm">Data cleaning, authority mapping, and record standardization before ERP or digital tool adoption.</p>
+          </div>
+          <div class="bg-white rounded-xl p-6 border border-slate-100 card-hover shadow-sm">
+            <div class="w-12 h-12 bg-cyan-100 rounded-lg flex items-center justify-center mb-4">
+              <i class="fas fa-robot text-cyan-600 text-xl"></i>
+            </div>
+            <h4 class="text-lg font-semibold text-slate-900 mb-2">AI-Assisted Workflow Systems</h4>
+            <p class="text-slate-600 text-sm">Human-gated AI for drafting, summarizing, comparing, and organizing documentation while keeping accountability human.</p>
+          </div>
+          <div class="bg-white rounded-xl p-6 border border-slate-100 card-hover shadow-sm">
+            <div class="w-12 h-12 bg-slate-100 rounded-lg flex items-center justify-center mb-4">
+              <i class="fas fa-briefcase text-slate-600 text-xl"></i>
+            </div>
+            <h4 class="text-lg font-semibold text-slate-900 mb-2">Executive Work Systems</h4>
+            <p class="text-slate-600 text-sm">Decision packets, governance artifacts, and review cycles that reduce friction and clarify responsibility.</p>
+          </div>
+          <div class="bg-white rounded-xl p-6 border border-slate-100 card-hover shadow-sm">
+            <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+              <i class="fas fa-sitemap text-blue-600 text-xl"></i>
+            </div>
+            <h4 class="text-lg font-semibold text-slate-900 mb-2">Pascalogix Structura Pathway</h4>
+            <p class="text-slate-600 text-sm">Method for organizing documentation, controls, and project governance before software is introduced.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Current Activities -->
+    <section id="current-activities" class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-white">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">Current Activities</h2>
+          <div class="w-20 h-1 bg-gradient-to-r from-blue-600 to-sky-500 mx-auto rounded-full"></div>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-slate-50 rounded-xl p-6 border border-slate-100">
+            <i class="fas fa-book text-blue-600 text-lg mb-3"></i>
+            <h4 class="font-semibold text-slate-900 mb-2">Documentation Controls Playbooks</h4>
+            <p class="text-slate-600 text-sm">Standards for versioning, approvals, evidence trails, and retention.</p>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-6 border border-slate-100">
+            <i class="fas fa-broom text-blue-600 text-lg mb-3"></i>
+            <h4 class="font-semibold text-slate-900 mb-2">Pre-ERP Data Cleaning Templates</h4>
+            <p class="text-slate-600 text-sm">Field-tested formats for aligning records before migration.</p>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-6 border border-slate-100">
+            <i class="fas fa-list-check text-blue-600 text-lg mb-3"></i>
+            <h4 class="font-semibold text-slate-900 mb-2">Construction Records Close-Out Checklists</h4>
+            <p class="text-slate-600 text-sm">Structured handover and close-out documentation sets.</p>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-6 border border-slate-100">
+            <i class="fas fa-user-shield text-blue-600 text-lg mb-3"></i>
+            <h4 class="font-semibold text-slate-900 mb-2">Human-Gated AI Workflows</h4>
+            <p class="text-slate-600 text-sm">Drafting, summarization, and comparison under human authority.</p>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-6 border border-slate-100">
+            <i class="fas fa-folder-open text-blue-600 text-lg mb-3"></i>
+            <h4 class="font-semibold text-slate-900 mb-2">Project Administration File Structure</h4>
+            <p class="text-slate-600 text-sm">Governance-ready folders, naming, and evidence mapping.</p>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-6 border border-slate-100">
+            <i class="fas fa-file-signature text-blue-600 text-lg mb-3"></i>
+            <h4 class="font-semibold text-slate-900 mb-2">Governance Packet Template</h4>
+            <p class="text-slate-600 text-sm">Decision-ready packets for reviews, approvals, and audits.</p>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-6 border border-slate-100 sm:col-span-2 lg:col-span-1 lg:col-start-2">
+            <i class="fas fa-users-gear text-blue-600 text-lg mb-3"></i>
+            <h4 class="font-semibold text-slate-900 mb-2">Subcontractor Records Review Matrix</h4>
+            <p class="text-slate-600 text-sm">Verification and compliance checks for third-party documentation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI-Assisted Systems -->
+    <section id="ai-systems" class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-2 gap-12 items-start">
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-6">AI-Assisted Systems</h2>
+            <div class="w-20 h-1 bg-gradient-to-r from-blue-600 to-sky-500 rounded-full mb-8"></div>
+            <p class="text-lg text-slate-700 mb-6 leading-relaxed">
+              Core position: <span class="font-semibold">Intent Before Intelligence.</span> Tools follow structure. Structure follows intent. AI does not replace human accountability.
+            </p>
+            <div class="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg">
+              <h4 class="font-semibold text-slate-900 mb-3">Human-Gated AI Workflows</h4>
+              <p class="text-slate-700 text-sm mb-4">
+                AI is used under human gating for drafting, summarizing, comparing, checking, and organizing documentation. Final authority and accountability remain human.
+              </p>
+              <p class="text-slate-700 text-sm">
+                Local AI demonstration available for private document work where cloud upload is not appropriate.
+              </p>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-100 shadow-sm">
+            <h3 class="text-xl font-semibold text-slate-900 mb-6">Use Cases</h3>
+            <ul class="space-y-4">
+              <li class="flex items-start gap-3">
+                <i class="fas fa-file-pen text-blue-600 mt-1"></i>
+                <span class="text-slate-700">Drafting and redrafting of project documentation, forms, and governance packets</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-scale-balanced text-blue-600 mt-1"></i>
+                <span class="text-slate-700">Comparison of records, contracts, and compliance evidence</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-magnifying-glass-chart text-blue-600 mt-1"></i>
+                <span class="text-slate-700">Summaries of lengthy documents for review and decision</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-check-double text-blue-600 mt-1"></i>
+                <span class="text-slate-700">Pre-checks for missing fields, approvals, and attachments</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-sitemap text-blue-600 mt-1"></i>
+                <span class="text-slate-700">Organizing scattered files into governed structures</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fas fa-database text-blue-600 mt-1"></i>
+                <span class="text-slate-700">Data extraction and mapping for Pre-ERP preparation</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Applied Livelihood & Field Enterprise -->
+    <section id="field-enterprise" class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-white">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">Applied Livelihood & Field Enterprise</h2>
+          <div class="w-20 h-1 bg-gradient-to-r from-blue-600 to-sky-500 mx-auto rounded-full"></div>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl p-8 border border-emerald-100">
+            <div class="w-14 h-14 bg-emerald-100 rounded-xl flex items-center justify-center mb-5">
+              <i class="fas fa-seedling text-emerald-600 text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-3">Murakami</h3>
+            <p class="text-slate-700 text-sm leading-relaxed">
+              Livelihood application focused on documentation of field processes, yields, and operational records. Field realities are organized into usable records for review and planning.
+            </p>
+          </div>
+          <div class="bg-gradient-to-br from-yellow-50 to-amber-50 rounded-2xl p-8 border border-amber-100">
+            <div class="w-14 h-14 bg-amber-100 rounded-xl flex items-center justify-center mb-5">
+              <i class="fas fa-leaf text-amber-600 text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-3">Lakatan Production</h3>
+            <p class="text-slate-700 text-sm leading-relaxed">
+              Documentation of cultivation cycles, inputs, schedules, and outputs. Records are structured for traceability and operational decision-making.
+            </p>
+          </div>
+          <div class="bg-gradient-to-br from-orange-50 to-red-50 rounded-2xl p-8 border border-orange-100">
+            <div class="w-14 h-14 bg-orange-100 rounded-xl flex items-center justify-center mb-5">
+              <i class="fas fa-paw text-orange-600 text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-3">Goat Multiplication</h3>
+            <p class="text-slate-700 text-sm leading-relaxed">
+              Field enterprise records covering herd tracking, health, breeding, and feeding. Documentation supports operational control and resource alignment.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pascalogix Structura -->
+    <section id="pascalogix" class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">Pascalogix Structura</h2>
+          <div class="w-20 h-1 bg-gradient-to-r from-blue-600 to-sky-500 mx-auto rounded-full"></div>
+        </div>
+        <div class="bg-white rounded-2xl p-6 sm:p-10 border border-slate-100 shadow-sm mb-10">
+          <p class="text-lg text-slate-700 leading-relaxed">
+            Pascalogix Structura is my working framework for organizing documentation, controls, and project governance. It is not presented here as software. It is the method used to prepare people, records, and authority before ERP or digital tools are introduced.
+          </p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-slate-50 rounded-xl p-6 border border-slate-100">
+            <h4 class="font-semibold text-slate-900 mb-3 flex items-center gap-2">
+              <i class="fas fa-shield-halved text-blue-600"></i>
+              Pre-ERP Governance
+            </h4>
+            <p class="text-slate-600 text-sm">Establish records, approvals, and authority mapping before system adoption.</p>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-6 border border-slate-100">
+            <h4 class="font-semibold text-slate-900 mb-3 flex items-center gap-2">
+              <i class="fas fa-layer-group text-blue-600"></i>
+              SQEF Documentation Pathway
+            </h4>
+            <p class="text-slate-600 text-sm">Safety, Quality, Efficiency, and Finance documentation aligned for operational control.</p>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-6 border border-slate-100">
+            <h4 class="font-semibold text-slate-900 mb-3 flex items-center gap-2">
+              <i class="fas fa-route text-blue-600"></i>
+              Advisory-to-System Pathway
+            </h4>
+            <p class="text-slate-600 text-sm">Move from advisory review to structured systems that teams can use and maintain.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Writing / Notes -->
+    <section id="writing" class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-white">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">Writing / Notes</h2>
+          <div class="w-20 h-1 bg-gradient-to-r from-blue-600 to-sky-500 mx-auto rounded-full"></div>
+        </div>
+        <div class="bg-slate-50 rounded-2xl p-6 sm:p-10 border border-slate-100">
+          <h4 class="text-sm font-semibold text-slate-500 uppercase tracking-wider mb-6">Selected Notes</h4>
+          <div class="space-y-6">
+            <div class="border-b border-slate-200 pb-6">
+              <h3 class="text-lg font-semibold text-slate-900 mb-2">Intent Before Intelligence</h3>
+              <p class="text-slate-600 text-sm">Why tools cannot substitute for governed records, approvals, and workflows. Structure must precede software.</p>
+            </div>
+            <div class="border-b border-slate-200 pb-6">
+              <h3 class="text-lg font-semibold text-slate-900 mb-2">The Close-Out Gap</h3>
+              <p class="text-slate-600 text-sm">How projects lose value when handover documentation is scattered, and how to build close-out as a system.</p>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold text-slate-900 mb-2">Human-Gated AI in Practice</h3>
+              <p class="text-slate-600 text-sm">Using AI for drafting and organizing while keeping authority, review, and accountability human.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Intake -->
+    <section id="contact" class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">Contact / Intake</h2>
+          <div class="w-20 h-1 bg-gradient-to-r from-blue-600 to-sky-500 mx-auto rounded-full"></div>
+        </div>
+        <div class="grid lg:grid-cols-2 gap-12">
+          <div>
+            <h3 class="text-xl font-semibold text-slate-900 mb-4">Project Fit Intake</h3>
+            <p class="text-slate-700 mb-6">
+              For solutions involving documentation systems, project administration, Pre-ERP preparation, AI-assisted workflows, or Pascalogix Structura-related work, send the problem, context, available records, and desired output.
+            </p>
+            <div class="bg-blue-50 border border-blue-100 rounded-xl p-6 mb-6">
+              <div class="flex items-start gap-3 mb-4">
+                <i class="fas fa-envelope text-blue-600 mt-1"></i>
+                <div>
+                  <p class="font-medium text-slate-900 text-sm">Direct Intake</p>
+                  <a href="mailto:hello@maynardpascasio.com" class="text-blue-600 hover:text-blue-700">hello@maynardpascasio.com</a>
+                </div>
+              <div class="flex items-start gap-3">
+                <i class="fas fa-circle-info text-blue-600 mt-1"></i>
+                <div>
+                  <p class="text-slate-700 text-sm">
+                    Note: No recruiters for unrelated roles. Advisory and project-fit discussions only.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-100 shadow-sm">
+            <form id="intake-form" class="space-y-5">
+              <div>
+                <label for="name" class="block text-sm font-medium text-slate-700 mb-1.5">Name *</label>
+                <input type="text" id="name" required class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition">
+              </div>
+              <div>
+                <label for="email" class="block text-sm font-medium text-slate-700 mb-1.5">Email *</label>
+                <input type="email" id="email" required class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition">
+              </div>
+              <div>
+                <label for="problem" class="block text-sm font-medium text-slate-700 mb-1.5">Problem *</label>
+                <textarea id="problem" rows="3" required class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition resize-none"></textarea>
+              </div>
+              <div>
+                <label for="context" class="block text-sm font-medium text-slate-700 mb-1.5">Context & Available Records *</label>
+                <textarea id="context" rows="3" required class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition resize-none"></textarea>
+              </div>
+              <div>
+                <label for="output" class="block text-sm font-medium text-slate-700 mb-1.5">Desired Output *</label>
+                <textarea id="output" rows="2" required class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition resize-none"></textarea>
+              </div>
+              <button type="submit" class="w-full px-6 py-3 bg-slate-900 text-white rounded-lg font-medium hover:bg-slate-800 transition-all shadow-lg hover:shadow-xl">
+                Send Intake
+              </button>
+              <p id="form-message" class="text-sm text-center hidden"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-300 py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+        <div class="text-center md:text-left">
+          <p class="text-lg font-semibold text-white mb-1">Maynard Rafael Pascasio</p>
+          <p class="text-sm text-slate-400">Governance, Documentation, Project Administration</p>
+        </div>
+        <div class="text-center">
+          <p class="text-lg font-semibold gradient-text">Intent Before Intelligence</p>
+        </div>
+        <div class="text-center md:text-right text-sm text-slate-500">
+          <p>&copy; 2024 Maynard Rafael Pascasio. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+<script>
+  // Mobile menu toggle
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('open');
+    const icon = menuBtn.querySelector('i');
+    icon.classList.toggle('fa-bars');
+    icon.classList.toggle('fa-xmark');
+  });
+
+  mobileNavLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      menuBtn.querySelector('i').classList.remove('fa-xmark');
+      menuBtn.querySelector('i').classList.add('fa-bars');
+    });
+  });
+
+  // Active nav link on scroll
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-link');
+
+  function activateNavLink() {
+    let current = '';
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - 100;
+      if (window.scrollY >= sectionTop) {
+        current = section.getAttribute('id');
+      }
+    });
+
+    navLinks.forEach(link => {
+      link.classList.remove('active');
+      if (link.getAttribute('href') === `#${current}`) {
+        link.classList.add('active');
+      }
+    });
+  }
+
+  window.addEventListener('scroll', activateNavLink);
+  window.addEventListener('load', activateNavLink);
+
+  // Intake form handler
+  const intakeForm = document.getElementById('intake-form');
+  const formMessage = document.getElementById('form-message');
+
+  intakeForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const problem = document.getElementById('problem').value;
+    const context = document.getElementById('context').value;
+    const output = document.getElementById('output').value;
+
+    const subject = encodeURIComponent(`Project Intake: ${problem.substring(0, 40)}`);
+    const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nProblem:\n${problem}\n\nContext & Available Records:\n${context}\n\nDesired Output:\n${output}`);
+    
+    window.location.href = `mailto:hello@maynardpascasio.com?subject=${subject}&body=${body}`;
+    
+    formMessage.textContent = 'Opening your email client to send intake...';
+    formMessage.classList.remove('hidden', 'text-red-600');
+    formMessage.classList.add('text-green-600');
+    
+    setTimeout(() => {
+      intakeForm.reset();
+      formMessage.classList.add('hidden');
+    }, 3000);
+  });
+</script>
+<script>(function(){document.addEventListener("click",function(e){var a=e.target.closest("[data-product-id]");if(!a)return;e.preventDefault();var pid=a.getAttribute("data-product-id");if(pid)parent.postMessage({type:"ecto-artifact-link-click",productId:pid},"*")})})();</script>
+</body>
+</html>
